@@ -1,88 +1,69 @@
-<h1 align="center">Hi there, I’m Ingeri Tresor 👋</h1>
-<h3 align="center">Full-stack developer, designer, and builder from Kigali, Rwanda 🇷🇼</h3>
+# Hi, I’m Ingeri Tresor
 
-<p align="center">
-  <a href="https://ingeritech.com" target="_blank">🌐 Ingeri Tech Ltd</a>
-  •
-  <a href="mailto:ingeritresor@gmail.com">📫 Email</a>
-  •
-  <a href="https://github.com/ingeri" target="_blank">💻 GitHub</a>
-</p>
+**Software developer and founder building practical digital products** in Kigali, Rwanda.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Location-Kigali%2C%20Rwanda-0A66C2?style=for-the-badge&logoColor=white" alt="Location" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaborations%20%26%20Freelance-36c99b?style=for-the-badge" alt="Open to collaborations" />
-</p>
+[Portfolio](https://ingeri.vercel.app) · [Email](mailto:ingeritresor@gmail.com) · [GitHub](https://github.com/ingeri)
 
-> Building practical digital products, elegant web experiences, and reliable systems that help people and businesses grow.
+![Location](https://img.shields.io/badge/Kigali%2C%20Rwanda-1a051d?style=for-the-badge&label=Based%20in&labelColor=1a051d&color=ff5f1f)
+![Focus](https://img.shields.io/badge/EdTech%20%C2%B7%20Commerce%20%C2%B7%20Data%20APIs-1a051d?style=for-the-badge&label=Building&labelColor=1a051d&color=ff5f1f)
+
+> I take ideas from product thinking to working software: useful interfaces, dependable application logic, and systems ready to ship.
 
 ---
 
-### 👨‍💻 About Me
+## About
 
-- 🌱 I build modern web apps, learning platforms, and cloud-ready software solutions.
-- 🚀 I’m the founder and lead builder at **Ingeri Tech Ltd**, creating digital services, hosting support, and ICT solutions for growing businesses.
-- 🎓 I’m balancing university studies with product work, research, and hands-on engineering.
-- 💡 I enjoy turning ideas into reliable, well-structured products with strong UX and clean architecture.
+I build software for real-world needs across **education, commerce, and data**. I lead **Ingeri Tech Ltd** while pursuing university studies, balancing product work with learning and hands-on engineering. I care about clear user experiences, maintainable systems, and getting useful products into people's hands.
 
----
+## How I Build
 
-### 🛠️ Tech Stack
+**UI & experience**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
+React · Next.js · TypeScript · Tailwind CSS
+
+**Application logic & APIs**
+
+Node.js · Python · Django · PHP
+
+**Data & persistence**
+
+PostgreSQL · MySQL · Supabase · Prisma
+
+**Containers & delivery**
+
+Docker · Git · Vercel
 
 ---
 
-### 🚀 Featured Work
+## Featured Work
 
-- **[Loyal Academy](https://github.com/)** — A modern e-learning and LMS platform built with Next.js, Prisma, and Supabase for engaging digital education experiences.
-- **[PiSquare Mall](https://github.com/)** — A multi-vendor marketplace with merchant dashboards, storefronts, and structured testing workflows.
-- **[Rwanda Admin API](https://github.com/)** — A data-driven API mapping Rwanda’s administrative structure from provinces to villages using MySQL and Python.
-- **[lit editor](https://github.com/)** — An open-source rich-text editor built with Tiptap and React, including formatting controls and math extensions.
+- **[Loyal Academy](https://github.com/)** · `[replace placeholder link]` — An e-learning and LMS platform for delivering structured digital learning. **Next.js · Prisma · Supabase**
+- **[PiSquare Mall](https://github.com/)** · `[replace placeholder link]` — A multi-vendor marketplace with merchant dashboards and individual storefronts. **Web app · Merchant tools · Testing workflows**
+- **[Rwanda Admin API](https://github.com/)** · `[replace placeholder link]` — A structured API for Rwanda’s administrative areas, from provinces to villages. **Python · MySQL**
+- **[lit editor](https://github.com/)** · `[replace placeholder link]` — An open-source rich-text editor with formatting controls and math extensions. **React · Tiptap**
 
 ---
 
-### 📊 GitHub Metrics
-
-Updated automatically every six hours from GitHub’s public API.
-
-<!-- github-stats:start -->
-<!-- github-stats:end -->
+## GitHub Metrics
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=ingeri&custom_title=My+Stats" alt="GitHub stats card" width="500" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Ingeri&show_icons=true&bg_color=1a051d&title_color=ff5f1f&text_color=f8fafc&icon_color=ff5f1f&border_color=ff5f1f" alt="Ingeri's GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ingeri&layout=compact&bg_color=1a051d&title_color=ff5f1f&text_color=f8fafc&border_color=ff5f1f" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://ghstats.dev/api/langs?username=ingeri&custom_title=Top+Languages" alt="Top languages chart" width="500" />
-  <img src="https://ghstats.dev/api/sparkline?username=ingeri&days=30&width=320&height=80" alt="Contribution sparkline" />
+  <img src="https://streak-stats.demolab.com/?user=Ingeri&background=1a051d&border=ff5f1f&stroke=ff5f1f&ring=ff5f1f&fire=ff5f1f&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=ff5f1f&sideLabels=f8fafc&dates=cbd5e1" alt="GitHub contribution streak" />
 </p>
-
----
-
-### 🤝 Let’s Connect
-
-I’m open to collaboration, product partnerships, and consulting work around software engineering, education tech, and digital transformation.
 
 <p align="center">
-  <a href="https://ingeritech.com" target="_blank">Website</a>
-  •
-  <a href="mailto:ingeritresor@gmail.com">Email</a>
-  •
-  <a href="https://github.com/ingeri" target="_blank">GitHub</a>
+  <a href="https://github.com/Ingeri/rot13-asm"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Ingeri&repo=rot13&bg_color=1a051d&title_color=ff5f1f&text_color=f8fafc&icon_color=ff5f1f&border_color=ff5f1f" alt="rot13-asm repository card" /></a>
+  <img src="https://github-stats-extended.vercel.app/api/gist?id=f578c47c5b4b0ebccb7dd5911adde456&bg_color=1a051d&title_color=ff5f1f&text_color=f8fafc&icon_color=ff5f1f&border_color=ff5f1f" alt="Featured gist card" />
 </p>
+
+*Stats refresh automatically every six hours.*
+
+## Let’s Connect
+
+Open to **product partnerships**, **freelance and consulting builds**, and **collaborative software projects**—especially in EdTech, commerce, and data products.
+
+[Start a conversation by email](mailto:ingeritresor@gmail.com) · [Explore my work](https://ingeri.vercel.app) · [GitHub](https://github.com/ingeri)
