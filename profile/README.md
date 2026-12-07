@@ -37,10 +37,10 @@ Docker · Git · Vercel
 
 ## Featured Work
 
-- **[Loyal Academy](https://github.com/Ingeri/loyal-academy)** · `[replace placeholder link]` — An e-learning and LMS platform for delivering structured digital learning. **Next.js · Prisma · Supabase**
+- **[Loyal Academy](https://github.com/Ingeri/loyal-academy)** · `[https://loyalleadershipinstitute.com]` — An e-learning and LMS platform for delivering structured digital learning. **Next.js · Prisma · Supabase**
 - **[PiSquare Mall](https://github.com/Ingeri/e-commerce)** · `[pisquaremall.com]` — A multi-vendor marketplace with merchant dashboards and individual storefronts. **Web app · Merchant tools · Testing workflows**
 - **[Rwanda Admin API](https://github.com/Ingeri/rwanda-api)** · `[rwanda.cu.ma]` — A structured API for Rwanda’s administrative areas, from provinces to villages. **Python · MySQL**
-- **[lit editor](https://github.com/Ingeri/lit-editor)** · `[lit-editor.vercel.app/viewer]` — An open-source rich-text editor with formatting controls and math extensions. **React · Tiptap**
+- **[lit editor](https://github.com/Ingeri/lit-editor)** · `[lit-editor.vercel.app]` — An open-source rich-text editor with formatting controls and math extensions. **React · Tiptap**
 
 ---
 
